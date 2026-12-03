@@ -1,80 +1,80 @@
 {
-  "updatedAt": "2026-12-02T02:47:07Z",
-  "gameDate": "2026-12-01",
-  "gameCount": 2,
+  "updatedAt": "2026-12-03T07:35:25Z",
+  "gameDate": "2026-12-02",
+  "gameCount": 11,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Pascal Siakam",
-      "team": "IND",
-      "gameId": "401910068",
-      "points": 38,
-      "rebounds": 2,
-      "assists": 4,
-      "steals": 1,
-      "blocks": 0
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "gameId": "401910081",
+      "points": 45,
+      "rebounds": 12,
+      "assists": 11,
+      "steals": 5,
+      "blocks": 1
     },
     "rebounds": {
-      "name": "Jarrett Allen",
-      "team": "CLE",
-      "gameId": "401910068",
-      "points": 9,
-      "rebounds": 12,
+      "name": "Adem Bona",
+      "team": "PHI",
+      "gameId": "401910077",
+      "points": 14,
+      "rebounds": 15,
       "assists": 3,
       "steals": 1,
       "blocks": 1
     },
     "assists": {
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "gameId": "401910069",
-      "points": 14,
-      "rebounds": 11,
-      "assists": 8,
-      "steals": 0,
-      "blocks": 3
+      "name": "Andrew Nembhard",
+      "team": "IND",
+      "gameId": "401910085",
+      "points": 10,
+      "rebounds": 2,
+      "assists": 12,
+      "steals": 1,
+      "blocks": 2
     }
   },
   "performers": [
     {
-      "name": "Pascal Siakam",
-      "team": "IND",
-      "gameId": "401910068",
-      "points": 38,
-      "rebounds": 2,
-      "assists": 4,
-      "steals": 1,
-      "blocks": 0
+      "name": "Luka Doncic",
+      "team": "LAL",
+      "gameId": "401910081",
+      "points": 45,
+      "rebounds": 12,
+      "assists": 11,
+      "steals": 5,
+      "blocks": 1
     },
     {
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "gameId": "401910069",
-      "points": 14,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "gameId": "401910079",
+      "points": 28,
+      "rebounds": 8,
+      "assists": 10,
+      "steals": 5,
+      "blocks": 2
+    },
+    {
+      "name": "Nikola Jokic",
+      "team": "DEN",
+      "gameId": "401910077",
+      "points": 18,
+      "rebounds": 13,
+      "assists": 11,
+      "steals": 1,
+      "blocks": 2
+    },
+    {
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401910088",
+      "points": 34,
       "rebounds": 11,
-      "assists": 8,
-      "steals": 0,
-      "blocks": 3
-    },
-    {
-      "name": "Tyrese Maxey",
-      "team": "PHI",
-      "gameId": "401910069",
-      "points": 29,
-      "rebounds": 2,
-      "assists": 4,
+      "assists": 5,
       "steals": 2,
-      "blocks": 0
-    },
-    {
-      "name": "LeBron James",
-      "team": "PHI",
-      "gameId": "401910069",
-      "points": 20,
-      "rebounds": 7,
-      "assists": 7,
-      "steals": 1,
-      "blocks": 0
+      "blocks": 2
     }
   ]
 }
