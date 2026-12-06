@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-05T07:55:37Z",
+  "updatedAt": "2026-12-06T07:41:32Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -12,7 +12,7 @@
       "losses": 15
     },
     "BOS": {
-      "wins": 14,
+      "wins": 15,
       "losses": 8
     },
     "CHA": {
@@ -37,7 +37,7 @@
     },
     "DET": {
       "wins": 14,
-      "losses": 7
+      "losses": 8
     },
     "GSW": {
       "wins": 11,
@@ -60,7 +60,7 @@
       "losses": 5
     },
     "MEM": {
-      "wins": 15,
+      "wins": 16,
       "losses": 8
     },
     "MIA": {
@@ -101,7 +101,7 @@
     },
     "POR": {
       "wins": 15,
-      "losses": 7
+      "losses": 8
     },
     "SAC": {
       "wins": 2,
