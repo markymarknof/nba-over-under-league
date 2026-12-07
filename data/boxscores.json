@@ -1,80 +1,80 @@
 {
-  "updatedAt": "2026-12-06T07:41:32Z",
-  "gameDate": "2026-12-05",
-  "gameCount": 2,
+  "updatedAt": "2026-12-07T08:23:21Z",
+  "gameDate": "2026-12-06",
+  "gameCount": 7,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "gameId": "401909452",
-      "points": 27,
-      "rebounds": 6,
-      "assists": 6,
-      "steals": 0,
-      "blocks": 3
+      "name": "Anthony Davis",
+      "team": "WSH",
+      "gameId": "401937099",
+      "points": 37,
+      "rebounds": 16,
+      "assists": 4,
+      "steals": 1,
+      "blocks": 1
     },
     "rebounds": {
-      "name": "Ausar Thompson",
-      "team": "DET",
-      "gameId": "401909452",
-      "points": 18,
-      "rebounds": 13,
-      "assists": 10,
+      "name": "Anthony Davis",
+      "team": "WSH",
+      "gameId": "401937099",
+      "points": 37,
+      "rebounds": 16,
+      "assists": 4,
       "steals": 1,
-      "blocks": 2
+      "blocks": 1
     },
     "assists": {
-      "name": "Ausar Thompson",
-      "team": "DET",
-      "gameId": "401909452",
-      "points": 18,
-      "rebounds": 13,
-      "assists": 10,
-      "steals": 1,
-      "blocks": 2
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "gameId": "401937101",
+      "points": 23,
+      "rebounds": 5,
+      "assists": 13,
+      "steals": 0,
+      "blocks": 1
     }
   },
   "performers": [
     {
-      "name": "Ausar Thompson",
-      "team": "DET",
-      "gameId": "401909452",
-      "points": 18,
+      "name": "Nikola Jokic",
+      "team": "DEN",
+      "gameId": "401937102",
+      "points": 30,
       "rebounds": 13,
       "assists": 10,
       "steals": 1,
-      "blocks": 2
+      "blocks": 1
     },
     {
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "gameId": "401909452",
-      "points": 27,
-      "rebounds": 6,
-      "assists": 6,
-      "steals": 0,
-      "blocks": 3
+      "name": "Anthony Davis",
+      "team": "WSH",
+      "gameId": "401937099",
+      "points": 37,
+      "rebounds": 16,
+      "assists": 4,
+      "steals": 1,
+      "blocks": 1
     },
     {
-      "name": "Deni Avdija",
-      "team": "POR",
-      "gameId": "401909453",
-      "points": 23,
-      "rebounds": 9,
-      "assists": 5,
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "gameId": "401937096",
+      "points": 35,
+      "rebounds": 12,
+      "assists": 8,
       "steals": 1,
       "blocks": 0
     },
     {
-      "name": "Cam Spencer",
-      "team": "MEM",
-      "gameId": "401909453",
-      "points": 24,
-      "rebounds": 5,
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "gameId": "401937098",
+      "points": 37,
+      "rebounds": 7,
       "assists": 7,
-      "steals": 0,
-      "blocks": 0
+      "steals": 1,
+      "blocks": 1
     }
   ]
 }
