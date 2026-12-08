@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2026-12-07T08:23:21Z",
-  "gameDate": "2026-12-06",
-  "gameCount": 7,
+  "updatedAt": "2026-12-08T18:38:28Z",
+  "gameDate": "2026-12-07",
+  "gameCount": 4,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Anthony Davis",
-      "team": "WSH",
-      "gameId": "401937099",
-      "points": 37,
-      "rebounds": 16,
-      "assists": 4,
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "gameId": "401937104",
+      "points": 54,
+      "rebounds": 7,
+      "assists": 7,
       "steals": 1,
-      "blocks": 1
+      "blocks": 0
     },
     "rebounds": {
-      "name": "Anthony Davis",
-      "team": "WSH",
-      "gameId": "401937099",
-      "points": 37,
-      "rebounds": 16,
-      "assists": 4,
+      "name": "Naz Reid",
+      "team": "CHA",
+      "gameId": "401937104",
+      "points": 24,
+      "rebounds": 14,
+      "assists": 1,
       "steals": 1,
       "blocks": 1
     },
     "assists": {
-      "name": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "gameId": "401937101",
-      "points": 23,
-      "rebounds": 5,
-      "assists": 13,
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "gameId": "401937104",
+      "points": 8,
+      "rebounds": 4,
+      "assists": 10,
       "steals": 0,
-      "blocks": 1
+      "blocks": 0
     }
   },
   "performers": [
     {
-      "name": "Nikola Jokic",
-      "team": "DEN",
-      "gameId": "401937102",
-      "points": 30,
-      "rebounds": 13,
-      "assists": 10,
-      "steals": 1,
-      "blocks": 1
-    },
-    {
-      "name": "Anthony Davis",
-      "team": "WSH",
-      "gameId": "401937099",
-      "points": 37,
-      "rebounds": 16,
-      "assists": 4,
-      "steals": 1,
-      "blocks": 1
-    },
-    {
-      "name": "Alperen Sengun",
-      "team": "HOU",
-      "gameId": "401937096",
-      "points": 35,
-      "rebounds": 12,
-      "assists": 8,
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "gameId": "401937104",
+      "points": 54,
+      "rebounds": 7,
+      "assists": 7,
       "steals": 1,
       "blocks": 0
     },
     {
-      "name": "Franz Wagner",
-      "team": "ORL",
-      "gameId": "401937098",
-      "points": 37,
-      "rebounds": 7,
-      "assists": 7,
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "gameId": "401937106",
+      "points": 47,
+      "rebounds": 2,
+      "assists": 3,
+      "steals": 0,
+      "blocks": 0
+    },
+    {
+      "name": "Zion Williamson",
+      "team": "NOP",
+      "gameId": "401937106",
+      "points": 29,
+      "rebounds": 9,
+      "assists": 3,
+      "steals": 1,
+      "blocks": 1
+    },
+    {
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "gameId": "401937103",
+      "points": 33,
+      "rebounds": 3,
+      "assists": 4,
       "steals": 1,
       "blocks": 1
     }
