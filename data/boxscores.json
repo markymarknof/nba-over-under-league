@@ -1,80 +1,80 @@
 {
-  "updatedAt": "2026-12-09T11:34:01Z",
-  "gameDate": "2026-12-08",
-  "gameCount": 2,
+  "updatedAt": "2026-12-11T15:15:29Z",
+  "gameDate": "2026-12-10",
+  "gameCount": 13,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Victor Wembanyama",
-      "team": "SAS",
-      "gameId": "401937080",
-      "points": 35,
-      "rebounds": 14,
-      "assists": 1,
-      "steals": 0,
-      "blocks": 3
+      "name": "Austin Reaves",
+      "team": "LAL",
+      "gameId": "401937115",
+      "points": 34,
+      "rebounds": 3,
+      "assists": 7,
+      "steals": 4,
+      "blocks": 0
     },
     "rebounds": {
-      "name": "Mitchell Robinson",
-      "team": "BOS",
-      "gameId": "401937079",
-      "points": 7,
-      "rebounds": 15,
-      "assists": 0,
+      "name": "Anthony Davis",
+      "team": "WSH",
+      "gameId": "401937109",
+      "points": 15,
+      "rebounds": 14,
+      "assists": 7,
       "steals": 1,
-      "blocks": 1
+      "blocks": 5
     },
     "assists": {
-      "name": "Onyeka Okongwu",
-      "team": "ATL",
-      "gameId": "401937079",
-      "points": 19,
-      "rebounds": 14,
-      "assists": 8,
-      "steals": 0,
+      "name": "Keyonte George",
+      "team": "UTAH",
+      "gameId": "401937115",
+      "points": 26,
+      "rebounds": 4,
+      "assists": 13,
+      "steals": 2,
       "blocks": 0
     }
   },
   "performers": [
     {
-      "name": "Victor Wembanyama",
-      "team": "SAS",
-      "gameId": "401937080",
-      "points": 35,
-      "rebounds": 14,
-      "assists": 1,
-      "steals": 0,
-      "blocks": 3
-    },
-    {
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "gameId": "401937079",
+      "name": "Karl-Anthony Towns",
+      "team": "NYK",
+      "gameId": "401937107",
       "points": 33,
       "rebounds": 10,
-      "assists": 3,
-      "steals": 2,
-      "blocks": 0
+      "assists": 6,
+      "steals": 3,
+      "blocks": 2
     },
     {
-      "name": "Onyeka Okongwu",
-      "team": "ATL",
-      "gameId": "401937079",
-      "points": 19,
-      "rebounds": 14,
-      "assists": 8,
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "gameId": "401937112",
+      "points": 27,
+      "rebounds": 6,
+      "assists": 11,
+      "steals": 2,
+      "blocks": 3
+    },
+    {
+      "name": "Zion Williamson",
+      "team": "NOP",
+      "gameId": "401937110",
+      "points": 31,
+      "rebounds": 5,
+      "assists": 6,
+      "steals": 4,
+      "blocks": 1
+    },
+    {
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "gameId": "401937117",
+      "points": 21,
+      "rebounds": 10,
+      "assists": 11,
       "steals": 0,
       "blocks": 0
-    },
-    {
-      "name": "Devin Vassell",
-      "team": "SAS",
-      "gameId": "401937080",
-      "points": 16,
-      "rebounds": 3,
-      "assists": 5,
-      "steals": 3,
-      "blocks": 3
     }
   ]
 }
