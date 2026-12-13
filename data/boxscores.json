@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T04:33:45Z",
+  "updatedAt": "2026-12-13T21:47:19Z",
   "gameDate": "2026-12-12",
-  "gameCount": 5,
+  "gameCount": 8,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
@@ -19,23 +19,33 @@
       "team": "MIA",
       "gameId": "401910094",
       "points": 23,
-      "rebounds": 16,
+      "rebounds": 17,
       "assists": 7,
       "steals": 1,
       "blocks": 1
     },
     "assists": {
-      "name": "Yaxel Lendeborg",
-      "team": "GSW",
-      "gameId": "401910093",
-      "points": 27,
-      "rebounds": 7,
-      "assists": 9,
-      "steals": 2,
-      "blocks": 2
+      "name": "Kingston Flemings",
+      "team": "ATL",
+      "gameId": "401910097",
+      "points": 16,
+      "rebounds": 4,
+      "assists": 17,
+      "steals": 1,
+      "blocks": 0
     }
   },
   "performers": [
+    {
+      "name": "Deni Avdija",
+      "team": "POR",
+      "gameId": "401910097",
+      "points": 25,
+      "rebounds": 8,
+      "assists": 11,
+      "steals": 3,
+      "blocks": 1
+    },
     {
       "name": "Yaxel Lendeborg",
       "team": "GSW",
@@ -51,30 +61,20 @@
       "team": "MIA",
       "gameId": "401910094",
       "points": 23,
-      "rebounds": 16,
+      "rebounds": 17,
       "assists": 7,
       "steals": 1,
       "blocks": 1
     },
     {
-      "name": "Donovan Mitchell",
-      "team": "CLE",
-      "gameId": "401910093",
-      "points": 38,
+      "name": "Kingston Flemings",
+      "team": "ATL",
+      "gameId": "401910097",
+      "points": 16,
       "rebounds": 4,
-      "assists": 4,
+      "assists": 17,
       "steals": 1,
       "blocks": 0
-    },
-    {
-      "name": "Cedric Coward",
-      "team": "MEM",
-      "gameId": "401910090",
-      "points": 25,
-      "rebounds": 11,
-      "assists": 7,
-      "steals": 0,
-      "blocks": 1
     }
   ]
 }
