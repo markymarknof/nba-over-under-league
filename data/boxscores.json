@@ -1,79 +1,79 @@
 {
-  "updatedAt": "2026-12-13T21:47:19Z",
-  "gameDate": "2026-12-12",
-  "gameCount": 8,
+  "updatedAt": "2026-12-14T14:18:52Z",
+  "gameDate": "2026-12-13",
+  "gameCount": 6,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Donovan Mitchell",
-      "team": "CLE",
-      "gameId": "401910093",
-      "points": 38,
-      "rebounds": 4,
-      "assists": 4,
-      "steals": 1,
-      "blocks": 0
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401910102",
+      "points": 46,
+      "rebounds": 15,
+      "assists": 8,
+      "steals": 3,
+      "blocks": 3
     },
     "rebounds": {
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "gameId": "401910094",
-      "points": 23,
-      "rebounds": 17,
-      "assists": 7,
-      "steals": 1,
-      "blocks": 1
+      "name": "Ivica Zubac",
+      "team": "IND",
+      "gameId": "401910100",
+      "points": 28,
+      "rebounds": 16,
+      "assists": 3,
+      "steals": 0,
+      "blocks": 0
     },
     "assists": {
-      "name": "Kingston Flemings",
-      "team": "ATL",
-      "gameId": "401910097",
-      "points": 16,
-      "rebounds": 4,
-      "assists": 17,
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "gameId": "401910098",
+      "points": 36,
+      "rebounds": 6,
+      "assists": 11,
       "steals": 1,
       "blocks": 0
     }
   },
   "performers": [
     {
-      "name": "Deni Avdija",
-      "team": "POR",
-      "gameId": "401910097",
-      "points": 25,
-      "rebounds": 8,
-      "assists": 11,
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401910102",
+      "points": 46,
+      "rebounds": 15,
+      "assists": 8,
       "steals": 3,
-      "blocks": 1
+      "blocks": 3
     },
     {
-      "name": "Yaxel Lendeborg",
-      "team": "GSW",
-      "gameId": "401910093",
-      "points": 27,
-      "rebounds": 7,
-      "assists": 9,
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "gameId": "401910098",
+      "points": 36,
+      "rebounds": 6,
+      "assists": 11,
+      "steals": 1,
+      "blocks": 0
+    },
+    {
+      "name": "Darius Acuff Jr.",
+      "team": "SAC",
+      "gameId": "401910103",
+      "points": 36,
+      "rebounds": 5,
+      "assists": 5,
       "steals": 2,
-      "blocks": 2
+      "blocks": 0
     },
     {
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "gameId": "401910094",
-      "points": 23,
-      "rebounds": 17,
-      "assists": 7,
-      "steals": 1,
-      "blocks": 1
-    },
-    {
-      "name": "Kingston Flemings",
-      "team": "ATL",
-      "gameId": "401910097",
-      "points": 16,
-      "rebounds": 4,
-      "assists": 17,
-      "steals": 1,
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "gameId": "401910099",
+      "points": 24,
+      "rebounds": 14,
+      "assists": 6,
+      "steals": 2,
       "blocks": 0
     }
   ]
