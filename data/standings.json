@@ -1,10 +1,10 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-17T05:59:10Z",
+  "updatedAt": "2026-12-18T05:30:02Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
-      "wins": 15,
+      "wins": 16,
       "losses": 10
     },
     "BKN": {
@@ -29,11 +29,11 @@
     },
     "DAL": {
       "wins": 15,
-      "losses": 10
+      "losses": 11
     },
     "DEN": {
       "wins": 14,
-      "losses": 10
+      "losses": 11
     },
     "DET": {
       "wins": 15,
@@ -49,7 +49,7 @@
     },
     "IND": {
       "wins": 11,
-      "losses": 15
+      "losses": 16
     },
     "LAC": {
       "wins": 5,
@@ -92,7 +92,7 @@
       "losses": 12
     },
     "PHI": {
-      "wins": 18,
+      "wins": 19,
       "losses": 9
     },
     "PHX": {
@@ -100,7 +100,7 @@
       "losses": 14
     },
     "POR": {
-      "wins": 15,
+      "wins": 16,
       "losses": 11
     },
     "SAC": {
