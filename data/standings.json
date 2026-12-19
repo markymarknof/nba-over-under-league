@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-18T05:30:02Z",
+  "updatedAt": "2026-12-19T05:21:35Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -9,23 +9,23 @@
     },
     "BKN": {
       "wins": 9,
-      "losses": 17
+      "losses": 18
     },
     "BOS": {
-      "wins": 19,
+      "wins": 20,
       "losses": 8
     },
     "CHA": {
-      "wins": 8,
+      "wins": 9,
       "losses": 17
     },
     "CHI": {
-      "wins": 11,
+      "wins": 12,
       "losses": 15
     },
     "CLE": {
       "wins": 11,
-      "losses": 16
+      "losses": 17
     },
     "DAL": {
       "wins": 15,
@@ -36,15 +36,15 @@
       "losses": 11
     },
     "DET": {
-      "wins": 15,
+      "wins": 16,
       "losses": 11
     },
     "GSW": {
       "wins": 14,
-      "losses": 12
+      "losses": 13
     },
     "HOU": {
-      "wins": 20,
+      "wins": 21,
       "losses": 7
     },
     "IND": {
@@ -53,42 +53,42 @@
     },
     "LAC": {
       "wins": 5,
-      "losses": 20
+      "losses": 21
     },
     "LAL": {
-      "wins": 20,
+      "wins": 21,
       "losses": 6
     },
     "MEM": {
       "wins": 19,
-      "losses": 9
+      "losses": 10
     },
     "MIA": {
-      "wins": 17,
+      "wins": 18,
       "losses": 9
     },
     "MIL": {
       "wins": 5,
-      "losses": 23
+      "losses": 24
     },
     "MIN": {
       "wins": 20,
-      "losses": 8
+      "losses": 9
     },
     "NOP": {
       "wins": 8,
-      "losses": 20
+      "losses": 21
     },
     "NYK": {
       "wins": 15,
-      "losses": 12
+      "losses": 13
     },
     "OKC": {
       "wins": 14,
-      "losses": 12
+      "losses": 13
     },
     "ORL": {
-      "wins": 13,
+      "wins": 14,
       "losses": 12
     },
     "PHI": {
@@ -96,7 +96,7 @@
       "losses": 9
     },
     "PHX": {
-      "wins": 12,
+      "wins": 13,
       "losses": 14
     },
     "POR": {
@@ -104,23 +104,23 @@
       "losses": 11
     },
     "SAC": {
-      "wins": 3,
+      "wins": 4,
       "losses": 22
     },
     "SAS": {
       "wins": 23,
-      "losses": 5
+      "losses": 6
     },
     "TOR": {
-      "wins": 10,
+      "wins": 11,
       "losses": 16
     },
     "UTA": {
       "wins": 7,
-      "losses": 21
+      "losses": 22
     },
     "WAS": {
-      "wins": 9,
+      "wins": 10,
       "losses": 18
     }
   }
