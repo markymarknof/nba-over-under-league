@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:47:41Z",
+  "updatedAt": "2026-12-21T15:35:59Z",
   "gameDate": "2026-12-20",
   "gameCount": 10,
   "source": "ESPN NBA box scores (unofficial)",
@@ -53,8 +53,8 @@
       "points": 30,
       "rebounds": 15,
       "assists": 2,
-      "steals": 2,
-      "blocks": 2
+      "steals": 3,
+      "blocks": 1
     },
     {
       "name": "Collin Murray-Boyles",
