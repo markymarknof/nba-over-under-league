@@ -1,18 +1,18 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-20T05:10:59Z",
+  "updatedAt": "2026-12-21T05:47:41Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
       "wins": 17,
-      "losses": 10
+      "losses": 11
     },
     "BKN": {
-      "wins": 9,
+      "wins": 10,
       "losses": 18
     },
     "BOS": {
-      "wins": 20,
+      "wins": 21,
       "losses": 8
     },
     "CHA": {
@@ -24,7 +24,7 @@
       "losses": 16
     },
     "CLE": {
-      "wins": 11,
+      "wins": 12,
       "losses": 17
     },
     "DAL": {
@@ -37,23 +37,23 @@
     },
     "DET": {
       "wins": 16,
-      "losses": 11
+      "losses": 12
     },
     "GSW": {
-      "wins": 14,
+      "wins": 15,
       "losses": 13
     },
     "HOU": {
       "wins": 21,
-      "losses": 7
+      "losses": 8
     },
     "IND": {
-      "wins": 11,
+      "wins": 12,
       "losses": 16
     },
     "LAC": {
       "wins": 5,
-      "losses": 21
+      "losses": 22
     },
     "LAL": {
       "wins": 22,
@@ -61,15 +61,15 @@
     },
     "MEM": {
       "wins": 19,
-      "losses": 10
+      "losses": 11
     },
     "MIA": {
-      "wins": 18,
+      "wins": 19,
       "losses": 9
     },
     "MIL": {
       "wins": 5,
-      "losses": 24
+      "losses": 25
     },
     "MIN": {
       "wins": 20,
@@ -77,14 +77,14 @@
     },
     "NOP": {
       "wins": 8,
-      "losses": 21
+      "losses": 22
     },
     "NYK": {
       "wins": 15,
       "losses": 13
     },
     "OKC": {
-      "wins": 14,
+      "wins": 15,
       "losses": 13
     },
     "ORL": {
@@ -96,7 +96,7 @@
       "losses": 9
     },
     "PHX": {
-      "wins": 13,
+      "wins": 14,
       "losses": 14
     },
     "POR": {
@@ -105,23 +105,23 @@
     },
     "SAC": {
       "wins": 4,
-      "losses": 22
+      "losses": 23
     },
     "SAS": {
-      "wins": 23,
+      "wins": 24,
       "losses": 6
     },
     "TOR": {
-      "wins": 11,
+      "wins": 12,
       "losses": 16
     },
     "UTA": {
       "wins": 7,
-      "losses": 22
+      "losses": 23
     },
     "WAS": {
       "wins": 10,
-      "losses": 18
+      "losses": 19
     }
   }
 }
