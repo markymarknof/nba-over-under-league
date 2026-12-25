@@ -1,80 +1,80 @@
 {
-  "updatedAt": "2026-12-24T06:14:57Z",
-  "gameDate": "2026-12-23",
-  "gameCount": 15,
+  "updatedAt": "2026-12-25T23:00:11Z",
+  "gameDate": "2026-12-25",
+  "gameCount": 2,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "gameId": "401910185",
-      "points": 39,
-      "rebounds": 7,
-      "assists": 15,
-      "steals": 1,
-      "blocks": 1
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401909097",
+      "points": 41,
+      "rebounds": 13,
+      "assists": 0,
+      "steals": 2,
+      "blocks": 2
     },
     "rebounds": {
-      "name": "Kel'el Ware",
-      "team": "MIL",
-      "gameId": "401910181",
-      "points": 19,
-      "rebounds": 19,
-      "assists": 2,
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401909097",
+      "points": 41,
+      "rebounds": 13,
+      "assists": 0,
       "steals": 2,
       "blocks": 2
     },
     "assists": {
-      "name": "Keyonte George",
-      "team": "UTAH",
-      "gameId": "401910178",
-      "points": 17,
-      "rebounds": 6,
-      "assists": 17,
-      "steals": 3,
-      "blocks": 0
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "gameId": "401909098",
+      "points": 30,
+      "rebounds": 4,
+      "assists": 9,
+      "steals": 4,
+      "blocks": 2
     }
   },
   "performers": [
     {
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "gameId": "401910185",
-      "points": 39,
-      "rebounds": 7,
-      "assists": 15,
-      "steals": 1,
-      "blocks": 1
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401909097",
+      "points": 41,
+      "rebounds": 13,
+      "assists": 0,
+      "steals": 2,
+      "blocks": 2
     },
     {
-      "name": "Keyonte George",
-      "team": "UTAH",
-      "gameId": "401910178",
-      "points": 17,
-      "rebounds": 6,
-      "assists": 17,
-      "steals": 3,
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "gameId": "401909098",
+      "points": 30,
+      "rebounds": 4,
+      "assists": 9,
+      "steals": 4,
+      "blocks": 2
+    },
+    {
+      "name": "Jalen Brunson",
+      "team": "NYK",
+      "gameId": "401909097",
+      "points": 32,
+      "rebounds": 7,
+      "assists": 5,
+      "steals": 0,
       "blocks": 0
     },
     {
-      "name": "Deni Avdija",
-      "team": "POR",
-      "gameId": "401910175",
-      "points": 27,
-      "rebounds": 12,
-      "assists": 9,
-      "steals": 2,
-      "blocks": 1
-    },
-    {
-      "name": "Jamal Murray",
-      "team": "DEN",
-      "gameId": "401910184",
-      "points": 39,
-      "rebounds": 7,
-      "assists": 7,
+      "name": "Neemias Queta",
+      "team": "BOS",
+      "gameId": "401909098",
+      "points": 15,
+      "rebounds": 9,
+      "assists": 3,
       "steals": 0,
-      "blocks": 1
+      "blocks": 3
     }
   ]
 }
