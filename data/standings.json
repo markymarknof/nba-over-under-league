@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-25T23:00:10Z",
+  "updatedAt": "2026-12-26T06:01:40Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -57,7 +57,7 @@
     },
     "LAL": {
       "wins": 23,
-      "losses": 7
+      "losses": 8
     },
     "MEM": {
       "wins": 21,
@@ -73,7 +73,7 @@
     },
     "MIN": {
       "wins": 21,
-      "losses": 10
+      "losses": 11
     },
     "NOP": {
       "wins": 8,
@@ -84,7 +84,7 @@
       "losses": 16
     },
     "OKC": {
-      "wins": 16,
+      "wins": 17,
       "losses": 14
     },
     "ORL": {
@@ -92,7 +92,7 @@
       "losses": 14
     },
     "PHI": {
-      "wins": 19,
+      "wins": 20,
       "losses": 11
     },
     "PHX": {
