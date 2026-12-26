@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T06:01:41Z",
+  "updatedAt": "2026-12-26T13:16:02Z",
   "gameDate": "2026-12-25",
-  "gameCount": 4,
+  "gameCount": 5,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
@@ -25,17 +25,27 @@
       "blocks": 4
     },
     "assists": {
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "gameId": "401909098",
-      "points": 30,
-      "rebounds": 4,
-      "assists": 9,
-      "steals": 4,
-      "blocks": 2
+      "name": "Nikola Jokic",
+      "team": "DEN",
+      "gameId": "401909101",
+      "points": 22,
+      "rebounds": 14,
+      "assists": 14,
+      "steals": 3,
+      "blocks": 1
     }
   },
   "performers": [
+    {
+      "name": "Nikola Jokic",
+      "team": "DEN",
+      "gameId": "401909101",
+      "points": 22,
+      "rebounds": 14,
+      "assists": 14,
+      "steals": 3,
+      "blocks": 1
+    },
     {
       "name": "Victor Wembanyama",
       "team": "SAS",
@@ -65,16 +75,6 @@
       "assists": 9,
       "steals": 4,
       "blocks": 2
-    },
-    {
-      "name": "LeBron James",
-      "team": "PHI",
-      "gameId": "401909099",
-      "points": 24,
-      "rebounds": 12,
-      "assists": 6,
-      "steals": 1,
-      "blocks": 0
     }
   ]
 }

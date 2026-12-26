@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-26T06:01:40Z",
+  "updatedAt": "2026-12-26T13:16:01Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -32,7 +32,7 @@
       "losses": 11
     },
     "DEN": {
-      "wins": 16,
+      "wins": 17,
       "losses": 12
     },
     "DET": {
@@ -41,7 +41,7 @@
     },
     "GSW": {
       "wins": 15,
-      "losses": 15
+      "losses": 16
     },
     "HOU": {
       "wins": 22,
