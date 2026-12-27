@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-27T05:53:36Z",
+  "updatedAt": "2026-12-27T13:27:48Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -53,14 +53,14 @@
     },
     "LAC": {
       "wins": 6,
-      "losses": 23
+      "losses": 24
     },
     "LAL": {
       "wins": 23,
       "losses": 8
     },
     "MEM": {
-      "wins": 21,
+      "wins": 22,
       "losses": 11
     },
     "MIA": {
