@@ -1,41 +1,51 @@
 {
-  "updatedAt": "2026-12-26T21:56:53Z",
+  "updatedAt": "2026-12-27T05:53:37Z",
   "gameDate": "2026-12-26",
-  "gameCount": 1,
+  "gameCount": 8,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Ja Morant",
-      "team": "POR",
-      "gameId": "401910187",
-      "points": 35,
-      "rebounds": 8,
-      "assists": 9,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "gameId": "401910193",
+      "points": 41,
+      "rebounds": 7,
+      "assists": 15,
+      "steals": 1,
+      "blocks": 1
+    },
+    "rebounds": {
+      "name": "Nic Claxton",
+      "team": "CHI",
+      "gameId": "401910192",
+      "points": 18,
+      "rebounds": 15,
+      "assists": 1,
       "steals": 0,
       "blocks": 0
     },
-    "rebounds": {
-      "name": "Donovan Clingan",
-      "team": "POR",
-      "gameId": "401910187",
-      "points": 22,
-      "rebounds": 14,
-      "assists": 1,
-      "steals": 1,
-      "blocks": 4
-    },
     "assists": {
-      "name": "Trae Young",
-      "team": "WSH",
-      "gameId": "401910187",
-      "points": 13,
-      "rebounds": 5,
-      "assists": 10,
-      "steals": 4,
-      "blocks": 0
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "gameId": "401910193",
+      "points": 41,
+      "rebounds": 7,
+      "assists": 15,
+      "steals": 1,
+      "blocks": 1
     }
   },
   "performers": [
+    {
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "gameId": "401910193",
+      "points": 41,
+      "rebounds": 7,
+      "assists": 15,
+      "steals": 1,
+      "blocks": 1
+    },
     {
       "name": "Alex Sarr",
       "team": "WSH",
@@ -65,16 +75,6 @@
       "assists": 1,
       "steals": 1,
       "blocks": 4
-    },
-    {
-      "name": "Will Riley",
-      "team": "WSH",
-      "gameId": "401910187",
-      "points": 24,
-      "rebounds": 9,
-      "assists": 2,
-      "steals": 2,
-      "blocks": 2
     }
   ]
 }
