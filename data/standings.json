@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-30T06:39:45Z",
+  "updatedAt": "2026-12-31T06:35:22Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -12,7 +12,7 @@
       "losses": 21
     },
     "BOS": {
-      "wins": 24,
+      "wins": 25,
       "losses": 8
     },
     "CHA": {
@@ -21,7 +21,7 @@
     },
     "CHI": {
       "wins": 13,
-      "losses": 19
+      "losses": 20
     },
     "CLE": {
       "wins": 15,
@@ -36,16 +36,16 @@
       "losses": 13
     },
     "DET": {
-      "wins": 19,
+      "wins": 20,
       "losses": 13
     },
     "GSW": {
-      "wins": 16,
+      "wins": 17,
       "losses": 17
     },
     "HOU": {
       "wins": 22,
-      "losses": 10
+      "losses": 11
     },
     "IND": {
       "wins": 15,
@@ -77,10 +77,10 @@
     },
     "NOP": {
       "wins": 8,
-      "losses": 26
+      "losses": 27
     },
     "NYK": {
-      "wins": 16,
+      "wins": 17,
       "losses": 16
     },
     "OKC": {
@@ -93,10 +93,10 @@
     },
     "PHI": {
       "wins": 22,
-      "losses": 11
+      "losses": 12
     },
     "PHX": {
-      "wins": 16,
+      "wins": 17,
       "losses": 16
     },
     "POR": {
@@ -112,16 +112,16 @@
       "losses": 6
     },
     "TOR": {
-      "wins": 13,
+      "wins": 14,
       "losses": 19
     },
     "UTA": {
       "wins": 9,
-      "losses": 24
+      "losses": 25
     },
     "WAS": {
       "wins": 12,
-      "losses": 21
+      "losses": 22
     }
   }
 }
