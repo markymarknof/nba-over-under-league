@@ -1,80 +1,80 @@
 {
-  "updatedAt": "2026-12-31T06:35:23Z",
-  "gameDate": "2026-12-30",
-  "gameCount": 6,
+  "updatedAt": "2027-01-01T07:03:41Z",
+  "gameDate": "2026-12-31",
+  "gameCount": 9,
   "source": "ESPN NBA box scores (unofficial)",
   "leaders": {
     "points": {
-      "name": "Jaylen Brown",
-      "team": "PHI",
-      "gameId": "401910223",
-      "points": 36,
-      "rebounds": 6,
-      "assists": 3,
-      "steals": 3,
-      "blocks": 1
+      "name": "Donovan Mitchell",
+      "team": "CLE",
+      "gameId": "401910228",
+      "points": 42,
+      "rebounds": 3,
+      "assists": 9,
+      "steals": 2,
+      "blocks": 0
     },
     "rebounds": {
       "name": "Karl-Anthony Towns",
       "team": "NYK",
-      "gameId": "401910224",
-      "points": 20,
-      "rebounds": 13,
-      "assists": 8,
-      "steals": 1,
-      "blocks": 1
+      "gameId": "401910234",
+      "points": 24,
+      "rebounds": 20,
+      "assists": 3,
+      "steals": 2,
+      "blocks": 2
     },
     "assists": {
-      "name": "Keyonte George",
-      "team": "UTAH",
-      "gameId": "401910224",
-      "points": 19,
-      "rebounds": 4,
-      "assists": 11,
-      "steals": 1,
+      "name": "Stephon Castle",
+      "team": "SAS",
+      "gameId": "401910226",
+      "points": 28,
+      "rebounds": 2,
+      "assists": 14,
+      "steals": 3,
       "blocks": 0
     }
   },
   "performers": [
     {
-      "name": "Tyrese Maxey",
-      "team": "PHI",
-      "gameId": "401910223",
-      "points": 34,
-      "rebounds": 5,
-      "assists": 8,
+      "name": "Donovan Mitchell",
+      "team": "CLE",
+      "gameId": "401910228",
+      "points": 42,
+      "rebounds": 3,
+      "assists": 9,
       "steals": 2,
-      "blocks": 1
-    },
-    {
-      "name": "Jaylen Brown",
-      "team": "PHI",
-      "gameId": "401910223",
-      "points": 36,
-      "rebounds": 6,
-      "assists": 3,
-      "steals": 3,
-      "blocks": 1
+      "blocks": 0
     },
     {
       "name": "Karl-Anthony Towns",
       "team": "NYK",
-      "gameId": "401910224",
-      "points": 20,
-      "rebounds": 13,
-      "assists": 8,
-      "steals": 1,
-      "blocks": 1
+      "gameId": "401910234",
+      "points": 24,
+      "rebounds": 20,
+      "assists": 3,
+      "steals": 2,
+      "blocks": 2
     },
     {
-      "name": "Miles Bridges",
-      "team": "PHX",
-      "gameId": "401910223",
-      "points": 33,
-      "rebounds": 6,
-      "assists": 6,
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "gameId": "401910233",
+      "points": 40,
+      "rebounds": 2,
+      "assists": 7,
       "steals": 1,
       "blocks": 0
+    },
+    {
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "gameId": "401910226",
+      "points": 31,
+      "rebounds": 13,
+      "assists": 3,
+      "steals": 1,
+      "blocks": 4
     }
   ]
 }

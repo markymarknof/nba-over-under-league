@@ -1,14 +1,14 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-31T06:35:22Z",
+  "updatedAt": "2027-01-01T07:03:41Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
-      "wins": 19,
+      "wins": 20,
       "losses": 13
     },
     "BKN": {
-      "wins": 12,
+      "wins": 13,
       "losses": 21
     },
     "BOS": {
@@ -17,14 +17,14 @@
     },
     "CHA": {
       "wins": 14,
-      "losses": 18
+      "losses": 19
     },
     "CHI": {
       "wins": 13,
       "losses": 20
     },
     "CLE": {
-      "wins": 15,
+      "wins": 16,
       "losses": 18
     },
     "DAL": {
@@ -32,7 +32,7 @@
       "losses": 11
     },
     "DEN": {
-      "wins": 18,
+      "wins": 19,
       "losses": 13
     },
     "DET": {
@@ -49,14 +49,14 @@
     },
     "IND": {
       "wins": 15,
-      "losses": 18
+      "losses": 19
     },
     "LAC": {
       "wins": 6,
-      "losses": 26
+      "losses": 27
     },
     "LAL": {
-      "wins": 25,
+      "wins": 26,
       "losses": 8
     },
     "MEM": {
@@ -65,30 +65,30 @@
     },
     "MIA": {
       "wins": 20,
-      "losses": 13
+      "losses": 14
     },
     "MIL": {
       "wins": 5,
-      "losses": 29
+      "losses": 30
     },
     "MIN": {
       "wins": 22,
-      "losses": 12
+      "losses": 13
     },
     "NOP": {
       "wins": 8,
-      "losses": 27
+      "losses": 28
     },
     "NYK": {
       "wins": 17,
-      "losses": 16
+      "losses": 17
     },
     "OKC": {
-      "wins": 19,
+      "wins": 20,
       "losses": 14
     },
     "ORL": {
-      "wins": 17,
+      "wins": 18,
       "losses": 15
     },
     "PHI": {
@@ -96,7 +96,7 @@
       "losses": 12
     },
     "PHX": {
-      "wins": 17,
+      "wins": 18,
       "losses": 16
     },
     "POR": {
@@ -105,10 +105,10 @@
     },
     "SAC": {
       "wins": 4,
-      "losses": 27
+      "losses": 28
     },
     "SAS": {
-      "wins": 29,
+      "wins": 30,
       "losses": 6
     },
     "TOR": {
