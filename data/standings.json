@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2027-01-01T07:03:41Z",
+  "updatedAt": "2027-01-02T06:34:26Z",
   "source": "ESPN standings (unofficial; see README)",
   "teams": {
     "ATL": {
@@ -12,7 +12,7 @@
       "losses": 21
     },
     "BOS": {
-      "wins": 25,
+      "wins": 26,
       "losses": 8
     },
     "CHA": {
@@ -28,7 +28,7 @@
       "losses": 18
     },
     "DAL": {
-      "wins": 20,
+      "wins": 21,
       "losses": 11
     },
     "DEN": {
@@ -36,7 +36,7 @@
       "losses": 13
     },
     "DET": {
-      "wins": 20,
+      "wins": 21,
       "losses": 13
     },
     "GSW": {
@@ -45,7 +45,7 @@
     },
     "HOU": {
       "wins": 22,
-      "losses": 11
+      "losses": 12
     },
     "IND": {
       "wins": 15,
@@ -53,7 +53,7 @@
     },
     "LAC": {
       "wins": 6,
-      "losses": 27
+      "losses": 28
     },
     "LAL": {
       "wins": 26,
@@ -69,7 +69,7 @@
     },
     "MIL": {
       "wins": 5,
-      "losses": 30
+      "losses": 31
     },
     "MIN": {
       "wins": 22,
@@ -89,10 +89,10 @@
     },
     "ORL": {
       "wins": 18,
-      "losses": 15
+      "losses": 16
     },
     "PHI": {
-      "wins": 22,
+      "wins": 23,
       "losses": 12
     },
     "PHX": {
@@ -108,20 +108,20 @@
       "losses": 28
     },
     "SAS": {
-      "wins": 30,
+      "wins": 31,
       "losses": 6
     },
     "TOR": {
-      "wins": 14,
+      "wins": 15,
       "losses": 19
     },
     "UTA": {
       "wins": 9,
-      "losses": 25
+      "losses": 26
     },
     "WAS": {
       "wins": 12,
-      "losses": 22
+      "losses": 23
     }
   }
 }
